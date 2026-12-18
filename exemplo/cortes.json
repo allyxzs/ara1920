@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "cut": "ribeye",
+      "weight_g": 320,
+      "thickness_cm": 3.5,
+      "doneness": "medium-rare"
+    },
+    {
+      "cut": "brisket",
+      "weight_g": 1800,
+      "thickness_cm": 8,
+      "doneness": "well"
+    },
+    {
+      "cut": "pork chop",
+      "weight_g": 240,
+      "thickness_cm": 2.5,
+      "doneness": "medium"
+    },
+    {
+      "cut": "chicken breast",
+      "weight_g": 200,
+      "thickness_cm": 2.5,
+      "doneness": "well"
+    },
+    {
+      "cut": "lamb rack",
+      "weight_g": 600,
+      "thickness_cm": 4,
+      "doneness": "medium"
+    }
+  ]
+}
